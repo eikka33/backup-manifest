@@ -1,0 +1,3 @@
+# Defaults read by: bin/manifest generate --config config/manifest.toml
+default_root = "."
+default_out = "manifest.sha256"
