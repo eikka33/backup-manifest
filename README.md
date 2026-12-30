@@ -59,6 +59,13 @@ changed notes/draft.md
 `config/manifest.toml` holds the default root and output name. Flags always
 win over the file, and the file is only read when `--config` points at it.
 
+## Notes
+
+Manifest paths are stored relative to the root, so the same manifest can be
+verified against a copied tree by passing `--root`. Verification is
+sequential: a home directory with tens of thousands of files takes a while,
+and each problem is printed on its own line before the summary.
+
 ## Tests
 
 ```sh
